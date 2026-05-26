@@ -1,0 +1,75 @@
+====== TEST METRICS SUMMARY: CUSTOM_CNN ======
+Accuracy: 0.958333
+Precision_macro: 0.958525
+Recall_macro: 0.958333
+F1_macro: 0.958168
+Macro_AUC: 0.997722
+
+Confusion Matrix:
+[[60  0  0  0  0  0]
+ [ 0 52  0  8  0  0]
+ [ 0  0 60  0  0  0]
+ [ 0  3  0 54  0  3]
+ [ 0  0  0  0 60  0]
+ [ 0  1  0  0  0 59]]
+
+TP / FP / TN / FN per class:
+crazing: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+inclusion: {'TP': 52, 'FP': 4, 'TN': 296, 'FN': 8}
+patches: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+pitted_surface: {'TP': 54, 'FP': 8, 'TN': 292, 'FN': 6}
+rolled-in_scale: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+scratches: {'TP': 59, 'FP': 3, 'TN': 297, 'FN': 1}
+
+=======================================================
+
+====== TEST METRICS SUMMARY: RESNET18_TRANSFER ======
+Accuracy: 1.000000
+Precision_macro: 1.000000
+Recall_macro: 1.000000
+F1_macro: 1.000000
+Macro_AUC: 1.000000
+
+Confusion Matrix:
+[[60  0  0  0  0  0]
+ [ 0 60  0  0  0  0]
+ [ 0  0 60  0  0  0]
+ [ 0  0  0 60  0  0]
+ [ 0  0  0  0 60  0]
+ [ 0  0  0  0  0 60]]
+
+TP / FP / TN / FN per class:
+crazing: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+inclusion: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+patches: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+pitted_surface: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+rolled-in_scale: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+scratches: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+
+=======================================================
+
+====== TEST METRICS SUMMARY: MOBILENETV2_TRANSFER ======
+Accuracy: 1.000000
+Precision_macro: 1.000000
+Recall_macro: 1.000000
+F1_macro: 1.000000
+Macro_AUC: 1.000000
+
+Confusion Matrix:
+[[60  0  0  0  0  0]
+ [ 0 60  0  0  0  0]
+ [ 0  0 60  0  0  0]
+ [ 0  0  0 60  0  0]
+ [ 0  0  0  0 60  0]
+ [ 0  0  0  0  0 60]]
+
+TP / FP / TN / FN per class:
+crazing: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+inclusion: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+patches: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+pitted_surface: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+rolled-in_scale: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+scratches: {'TP': 60, 'FP': 0, 'TN': 300, 'FN': 0}
+
+=======================================================
+
